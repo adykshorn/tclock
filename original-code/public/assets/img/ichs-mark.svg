@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="ICHS">
+  <path d="M60 4 109 23v33c0 31-21 50-49 60C32 106 11 87 11 56V23Z" fill="#ffffff" stroke="#252328" stroke-width="6"/>
+  <path d="M60 15 98 30v25c0 23-14 38-38 47-24-9-38-24-38-47V30Z" fill="#6ba61b"/>
+  <path d="M60 15v87c24-9 38-24 38-47V30Z" fill="#24432c"/>
+  <path d="M51 29h18v13H65v36h9v13H46V78h9V42h-4z" fill="#f4f4f4" stroke="#252328" stroke-width="3"/>
+</svg>
+

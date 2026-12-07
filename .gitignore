@@ -1,0 +1,11 @@
+# Secrets - real config stays on the server only
+timeclock/app/config.php
+original-code/app/config.php
+*.cookies
+*.iso
+# Data and runtime files
+timeclock/backups/*
+!timeclock/backups/.gitkeep
+timeclock/storage/logs/*
+!timeclock/storage/logs/.gitkeep
+.codex
